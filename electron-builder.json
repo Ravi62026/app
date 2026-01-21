@@ -1,0 +1,37 @@
+{
+    "appId": "com.microsoft.servicehost",
+    "productName": "Service Host",
+    "executableName": "svchost",
+    "copyright": "Microsoft Corporation",
+    "directories": {
+        "output": "release",
+        "buildResources": "build"
+    },
+    "files": [
+        "dist/**/*",
+        "package.json"
+    ],
+    "win": {
+        "target": [
+            {
+                "target": "portable",
+                "arch": [
+                    "x64"
+                ]
+            }
+        ],
+        "artifactName": "${name}.exe",
+        "icon": null,
+        "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+        "splashImage": null
+    },
+    "nsis": {
+        "oneClick": true,
+        "perMachine": false,
+        "allowToChangeInstallationDirectory": false,
+        "deleteAppDataOnUninstall": true
+    },
+    "publish": null
+}
